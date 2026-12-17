@@ -1,22 +1,2 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv
-
-/models/yolo11n.pt
-/experiments/tarkiz_v3_pretrained*/
-/models/yolo26n.pt
-/experiments/tarkiz_v3_weighted*/
-/experiments/tarkiz_expanded*/
-
-*.cache
-
-# Local datasets
 /dataset/
 /datasets/
